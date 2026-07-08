@@ -28,7 +28,7 @@ We can even use **bold**. *italic*, or ***bold italic*** text.
 """
 
 # Define Content Blocks for The Page
-children_blocks =  [
+children_blocks = [
     # ── Heading 1 ───────────────────────────────────────────────
     {
         "object": "block",
